@@ -1,4 +1,4 @@
-FROM quay.io/fedora/fedora-kinoite:45@sha256:0c5aba08cc59a53987194dc0099652904e7ce55d6ad96f7ec2fc931774ea73cc
+FROM quay.io/fedora/fedora-kinoite:45@sha256:eb145adc6fd020526bdc2d5101d7e27c4e90ccab02e5dbf49816e2825808a922
 
 # Remove unused packages
 RUN dnf5 rm -y \
